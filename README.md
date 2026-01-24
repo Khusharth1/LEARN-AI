@@ -38,14 +38,11 @@ It demonstrates modular design, separation of concerns, and applied AI logic.
 
 ## 📂 Documentation
 
-Detailed architecture and system design documents are available:
+Detailed system design and architecture documents:
 
-- System Architecture  
-- Data Flow Architecture  
-- Component Architecture  
-- AI Intelligence Flow  
-
-(Documentation files are included in the repository.)
+- 📐 [System Architecture](docs/ARCHITECTURE_DIAGRAMS.md)
+- 📘 [Project Documentation](docs/PROJECT_DOCUMENTATION.md)
+- 🧪 [Testing Guide](docs/TESTING_GUIDE.md)
 
 ---
 
@@ -67,3 +64,5 @@ This project is under active development and documentation refinement.
 ## 👤 Author
 
 Manan Gupta
+Computer Science Student
+Project: LearnAI – Intelligent Quiz & Tutoring Platform
