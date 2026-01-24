@@ -1,3 +1,7 @@
+![GitHub license](https://img.shields.io/github/license/MananGupta1910/LEARN-AI)
+![GitHub stars](https://img.shields.io/github/stars/MananGupta1910/LEARN-AI)
+![GitHub forks](https://img.shields.io/github/forks/MananGupta1910/LEARN-AI)
+
 # LEARN-AI
 
 LEARN-AI is an AI-powered quiz and tutoring platform designed to help students learn computer science concepts through intelligent assessments and interactive explanations.
