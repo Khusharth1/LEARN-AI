@@ -1,0 +1,69 @@
+# LEARN-AI
+
+LEARN-AI is an AI-powered quiz and tutoring platform designed to help students learn computer science concepts through intelligent assessments and interactive explanations.
+
+The system combines AI-driven quiz generation with a guided tutoring experience, focusing on conceptual clarity, adaptive difficulty, and structured learning.
+
+---
+
+## 🎯 Project Objectives
+
+- Provide an interactive learning platform for computer science students  
+- Demonstrate practical use of OOP, DSA, and software engineering principles  
+- Integrate AI-based question generation and tutoring logic  
+- Track learning progress and recommend improvement areas  
+
+---
+
+## 🚀 Key Features
+
+- AI-generated quizzes with adaptive difficulty  
+- Intelligent AI tutor for concept explanations  
+- Topic-wise assessment and feedback  
+- Local question bank fallback system  
+- Progress tracking and performance insights  
+
+---
+
+## 🧠 Academic Relevance
+
+This project is suitable for:
+- Object-Oriented Programming (OOP)
+- Data Structures and Algorithms (DSA)
+- Software Engineering
+
+It demonstrates modular design, separation of concerns, and applied AI logic.
+
+---
+
+## 📂 Documentation
+
+Detailed architecture and system design documents are available:
+
+- System Architecture  
+- Data Flow Architecture  
+- Component Architecture  
+- AI Intelligence Flow  
+
+(Documentation files are included in the repository.)
+
+---
+
+## 🛠️ Technology Stack
+
+- Frontend: React, Vite  
+- Styling: Tailwind CSS  
+- AI Integration: Google Gemini (optional)  
+- Storage: Browser Local Storage  
+
+---
+
+## 📌 Status
+
+This project is under active development and documentation refinement.
+
+---
+
+## 👤 Author
+
+Manan Gupta
