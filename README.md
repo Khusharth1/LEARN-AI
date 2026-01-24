@@ -64,11 +64,11 @@ Detailed system design and architecture documents:
 1. Clone the repository
    ```bash
    git clone https://github.com/MananGupta1910/LEARN-AI.git
-2. Go inside the project folder
+2. Go inside the project folder <br>
   cd LEARN-AI
-3. Install required packages
+3. Install required packages <br>
   npm install
-4. Start the project
+4. Start the project <br>
   npm run dev
 
 After this, open your browser and go to:
@@ -84,6 +84,6 @@ This project is under active development and documentation refinement.
 
 ## 👤 Author
 
-Manan Gupta
-Computer Science Student
-Project: LearnAI – Intelligent Quiz & Tutoring Platform
+<b>Manan Gupta</b> <br>
+Computer Science Student <br>
+Project: LearnAI – Intelligent Quiz & Tutoring Platform 
