@@ -55,6 +55,23 @@ Detailed system design and architecture documents:
 
 ---
 
+## ⚙️ Setup & Run Instructions
+
+1. Clone the repository
+   ```bash
+   git clone https://github.com/MananGupta1910/LEARN-AI.git
+2. Go inside the project folder
+  cd LEARN-AI
+3. Install required packages
+  npm install
+4. Start the project
+  npm run dev
+
+After this, open your browser and go to:
+  http://localhost:5173
+  
+---
+
 ## 📌 Status
 
 This project is under active development and documentation refinement.
