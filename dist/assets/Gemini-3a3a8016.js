@@ -1,4 +1,5 @@
-const g="https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent";async function y({subject:r,difficulty:t,count:e,userProgress:s=null}){var o;const a="AIzaSyAvu0B27g94IY1_P_eY9T67-RBewbQrsqI",i=s?`User's weak areas: ${((o=s.weak_topics)==null?void 0:o.join(", "))||"None identified yet"}. Current performance level: ${s.average_score||"Unknown"}.`:"",n=`You are an expert computer science educator creating quiz questions for students.
+const g="Enter Your API URL here";
+export async function y({subject:r,difficulty:t,count:e,userProgress:s=null}){var o;const a="Enter your API Key here",i=s?`User's weak areas: ${((o=s.weak_topics)==null?void 0:o.join(", "))||"None identified yet"}. Current performance level: ${s.average_score||"Unknown"}.`:"",n=`You are an expert computer science educator creating quiz questions for students.
 
 SUBJECT: ${r}
 DIFFICULTY: ${t}
